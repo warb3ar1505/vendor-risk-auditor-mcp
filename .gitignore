@@ -1,0 +1,7 @@
+.env
+*.db
+*.log
+*.exe
+.cf_tunnel_token
+__pycache__/
+.venv/
