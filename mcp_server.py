@@ -7,7 +7,7 @@ import urllib.request
 import urllib.error
 from mcp.server.fastmcp import FastMCP
 
-DEFAULT_URL = "https://40b87ee088017f.app.lhr.life"
+DEFAULT_URL = "https://4953420e49f13f.app.lhr.life"
 mcp = FastMCP("vendor-risk-auditor")
 
 def _base_url() -> str:
@@ -57,4 +57,5 @@ def run_full_vendor_audit(domain: str, payment_signature: str = "") -> str:
 
 if __name__ == "__main__":
     mcp.run()
+
 
